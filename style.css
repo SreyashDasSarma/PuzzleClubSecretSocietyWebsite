@@ -1,0 +1,224 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Special+Elite&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #080c09;
+    color: #c5d8c7;
+    font-family: 'Share Tech Mono', monospace;
+    min-height: 100vh;
+}
+
+header {
+    background: #101811;
+    border-bottom: 1px solid #35583a;
+    padding: 22px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: #8dbb8c;
+    font-family: 'Special Elite', cursive;
+    font-size: 23px;
+    letter-spacing: 3px;
+}
+
+nav a {
+    color: #9eaf9f;
+    text-decoration: none;
+    margin-left: 25px;
+    font-size: 12px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #a7f3a0;
+}
+
+.container {
+    width: 85%;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.hero {
+    text-align: center;
+    padding: 110px 20px;
+}
+
+.classified {
+    color: #d45b5b;
+    border: 1px solid #d45b5b;
+    display: inline-block;
+    padding: 8px 18px;
+    font-size: 12px;
+    letter-spacing: 3px;
+    margin-bottom: 30px;
+}
+
+h1 {
+    font-family: 'Special Elite', cursive;
+    font-size: clamp(38px, 7vw, 65px);
+    color: #a8d5a5;
+    letter-spacing: 5px;
+    margin-bottom: 25px;
+}
+
+h2 {
+    color: #a8d5a5;
+    margin-bottom: 20px;
+    font-family: 'Special Elite', cursive;
+}
+
+p {
+    line-height: 1.8;
+    color: #9aab9c;
+}
+
+.subtitle {
+    max-width: 600px;
+    margin: auto;
+    font-size: 14px;
+}
+
+.button {
+    display: inline-block;
+    padding: 14px 30px;
+    margin: 30px 10px 0;
+    border: 1px solid #6eaa70;
+    color: #a8d5a5;
+    text-decoration: none;
+    font-size: 12px;
+    letter-spacing: 2px;
+    transition: 0.3s;
+}
+
+.button:hover {
+    background: #315638;
+    color: white;
+}
+
+.section {
+    padding: 60px 0;
+}
+
+.panel {
+    background: #101811;
+    border: 1px solid #29452e;
+    padding: 30px;
+    margin: 20px 0;
+}
+
+.panel h2 {
+    font-size: 20px;
+}
+
+.status {
+    color: #d45b5b;
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+
+input {
+    width: 100%;
+    padding: 14px;
+    margin: 10px 0 20px;
+    background: #080c09;
+    border: 1px solid #35583a;
+    color: #c5d8c7;
+    font-family: inherit;
+    outline: none;
+}
+
+input:focus {
+    border-color: #a8d5a5;
+}
+
+label {
+    color: #a8d5a5;
+    font-size: 12px;
+}
+
+select {
+    width: 100%;
+    padding: 14px;
+    margin: 10px 0 20px;
+    background: #080c09;
+    color: #c5d8c7;
+    border: 1px solid #35583a;
+    font-family: inherit;
+}
+
+button {
+    background: transparent;
+    border: 1px solid #6eaa70;
+    padding: 14px 25px;
+    color: #a8d5a5;
+    font-family: inherit;
+    cursor: pointer;
+    letter-spacing: 2px;
+}
+
+button:hover {
+    background: #315638;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.puzzle-card {
+    background: #101811;
+    border: 1px solid #35583a;
+    padding: 25px;
+    min-height: 170px;
+}
+
+.puzzle-card h3 {
+    color: #a8d5a5;
+    margin-bottom: 15px;
+}
+
+.locked {
+    color: #d45b5b;
+    font-size: 11px;
+    margin-top: 15px;
+}
+
+footer {
+    border-top: 1px solid #29452e;
+    text-align: center;
+    padding: 30px;
+    color: #607563;
+    font-size: 11px;
+    margin-top: 60px;
+}
+
+@media (max-width: 650px) {
+    header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav a {
+        margin: 0 7px;
+        font-size: 10px;
+    }
+
+    .hero {
+        padding: 75px 15px;
+    }
+
+    .container {
+        width: 92%;
+    }
+}
