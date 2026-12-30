@@ -31,23 +31,29 @@
 
         <div class="panel">
 
-            <h2>CREATE YOUR UNIT</h2>
+        <h2>CREATE YOUR UNIT</h2>
 
             <label>TEAM NAME</label>
-            <input type="text" placeholder="Enter team name">
 
-            <button type="button">CREATE TEAM</button>
+            <input id="team-name"
+                type="text"
+                placeholder="Enter team name">
+
+            <button onclick="createTeam()">
+                CREATE TEAM
+            </button>
 
         </div>
 
         <div class="panel">
 
-            <h2>JOIN AN EXISTING UNIT</h2>
+            <h2>TEAM INFORMATION</h2>
 
-            <label>INVITATION CODE</label>
-            <input type="text" placeholder="Enter team code">
+            <p>UNIT:</p>
 
-            <button type="button">JOIN TEAM</button>
+            <p id="team-display">
+                AWAITING REGISTRATION
+            </p>
 
         </div>
 
@@ -69,5 +75,6 @@
     THE ORDER // TEAM MANAGEMENT DIVISION
 </footer>
 
+<script src="script.js"></script>
 </body>
 </html>

@@ -1,0 +1,58 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Member Login | The Order</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <div class="logo">THE ORDER</div>
+    <nav>
+        <a href="index.html">HOME</a>
+        <a href="register.html">REGISTER</a>
+    </nav>
+</header>
+
+<div class="container">
+    <section class="section">
+
+        <div class="classified">PERSONNEL ACCESS // RESTRICTED</div>
+
+        <h1>MEMBER LOGIN</h1>
+
+        <div class="panel">
+
+            <label>EMAIL ADDRESS</label>
+            <input id="login-email" type="email"
+                   placeholder="Enter registered email">
+
+            <label>PASSWORD</label>
+            <input id="login-password" type="password"
+                   placeholder="Enter password">
+
+            <button onclick="loginMember()">
+                AUTHENTICATE
+            </button>
+
+            <p id="login-message" style="margin-top:20px;"></p>
+
+        </div>
+
+        <p>Not registered?
+            <a href="register.html">Apply for membership</a>
+        </p>
+
+    </section>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="supabase.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>

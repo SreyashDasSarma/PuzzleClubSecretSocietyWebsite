@@ -23,71 +23,109 @@
 
 <div class="container">
 
-    <section class="section">
+    
+<section class="section">
 
-        <div class="classified">LEVEL 02 // TRAINING FILES</div>
+    <div class="classified">LEVEL 02 // TRAINING FILES</div>
 
         <h1>THE FIVE TRIALS</h1>
 
-        <p>
-            Five examinations have been prepared for all
-            registered recruitment teams.
-        </p>
+        <!-- BEFORE EVENT RELEASE -->
+        <div id="pre-event" class="panel">
 
-        <div class="grid">
+            <p class="status">[ ACCESS RESTRICTED ]</p>
 
-            <div class="puzzle-card">
-                <h3>TRIAL 01</h3>
-                <p>Examination file 001</p>
-                <p class="locked">[ LOCKED ]</p>
-            </div>
+            <h2>TRAINING MATERIALS UNAVAILABLE</h2>
 
-            <div class="puzzle-card">
-                <h3>TRIAL 02</h3>
-                <p>Examination file 002</p>
-                <p class="locked">[ LOCKED ]</p>
-            </div>
-
-            <div class="puzzle-card">
-                <h3>TRIAL 03</h3>
-                <p>Examination file 003</p>
-                <p class="locked">[ LOCKED ]</p>
-            </div>
-
-            <div class="puzzle-card">
-                <h3>TRIAL 04</h3>
-                <p>Examination file 004</p>
-                <p class="locked">[ LOCKED ]</p>
-            </div>
-
-            <div class="puzzle-card">
-                <h3>TRIAL 05</h3>
-                <p>Examination file 005</p>
-                <p class="locked">[ LOCKED ]</p>
-            </div>
+            <p>
+                All five examinations will become available
+                April 3, 2027 at 1:00 PM EDT.
+            </p>
 
         </div>
 
-        <section class="panel" style="margin-top: 50px;">
+        <!-- AFTER EVENT RELEASE -->
+        <div id="event-active" hidden>
 
-            <div class="classified">LEVEL 03 // FINAL EXAMINATION</div>
+            <div class="panel">
+                <p class="status">[ SYSTEM ACTIVE ]</p>
+                <h2>TRAINING MATERIALS RELEASED</h2>
+                <p id="progress">0 / 5 TRIALS COMPLETED</p>
+            </div>
 
-            <h2>THE FINAL METAPUZZLE</h2>
+            <div class="grid">
 
-            <p>
-                Only those who successfully complete the
-                recruitment trials may approach final initiation.
-            </p>
+                <div class="puzzle-card">
+                    <h3>TRIAL 01</h3>
+                    <p id="status-puzzle1">INCOMPLETE</p>
+                    <input id="answer-puzzle1" placeholder="Enter solution">
+                    <button onclick="submitPuzzle('puzzle1')">SUBMIT</button>
+                </div>
 
-            <p class="locked">
-                [ THREE-PART AUTHENTICATION REQUIRED ]
-            </p>
+                <div class="puzzle-card">
+                    <h3>TRIAL 02</h3>
+                    <p id="status-puzzle2">INCOMPLETE</p>
+                    <input id="answer-puzzle2" placeholder="Enter solution">
+                    <button onclick="submitPuzzle('puzzle2')">SUBMIT</button>
+                </div>
 
-            <p class="locked">
-                [ FIVE ATTEMPTS AUTHORIZED ]
-            </p>
+                <div class="puzzle-card">
+                    <h3>TRIAL 03</h3>
+                    <p id="status-puzzle3">INCOMPLETE</p>
+                    <input id="answer-puzzle3" placeholder="Enter solution">
+                    <button onclick="submitPuzzle('puzzle3')">SUBMIT</button>
+                </div>
 
-        </section>
+                <div class="puzzle-card">
+                    <h3>TRIAL 04</h3>
+                    <p id="status-puzzle4">INCOMPLETE</p>
+                    <input id="answer-puzzle4" placeholder="Enter solution">
+                    <button onclick="submitPuzzle('puzzle4')">SUBMIT</button>
+                </div>
+
+                <div class="puzzle-card">
+                    <h3>TRIAL 05</h3>
+                    <p id="status-puzzle5">INCOMPLETE</p>
+                    <input id="answer-puzzle5" placeholder="Enter solution">
+                    <button onclick="submitPuzzle('puzzle5')">SUBMIT</button>
+                </div>
+
+            </div>
+
+            <!-- FINAL METAPUZZLE -->
+            <section id="final-section" class="panel" hidden>
+
+                <div class="classified">LEVEL 03 // FINAL EXAMINATION</div>
+
+                <h2>FINAL AUTHENTICATION</h2>
+
+                <p>All five trials completed. Initiation is now available.</p>
+
+                <br>
+
+                <label>IDENTIFICATION (ID)</label>
+                <input id="final-id" placeholder="Enter ID">
+
+                <label>PASSWORD</label>
+                <input id="final-password" type="password"
+                    placeholder="Enter password">
+
+                <label>PASSKEY</label>
+                <input id="final-passkey" placeholder="Enter passkey">
+
+                <p id="attempts">5 / 5 ATTEMPTS REMAINING</p>
+
+                <br>
+
+                <button id="final-submit" onclick="submitFinal()">
+                    SUBMIT AUTHENTICATION
+                </button>
+
+                <p id="final-result"></p>
+
+            </section>
+
+        </div>
 
     </section>
 
@@ -96,6 +134,14 @@
 <footer>
     THE ORDER // TRAINING DIVISION
 </footer>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="supabase.js"></script>
+<script src="script.js"></script>
+
+<script>
+    requireLogin();
+</script>
 
 </body>
 </html>

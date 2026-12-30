@@ -1,0 +1,79 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Member Dashboard | The Order</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <div class="logo">THE ORDER</div>
+
+    <nav>
+        <a href="dashboard.html">DASHBOARD</a>
+        <a href="team.html">TEAMS</a>
+        <a href="puzzles.html">PUZZLES</a>
+        <a href="#" onclick="logoutMember(); return false;">LOGOUT</a>
+    </nav>
+</header>
+
+<div class="container">
+
+    <section class="section">
+
+        <div class="classified">AUTHORIZED PERSONNEL ONLY</div>
+
+        <h1>MEMBER DASHBOARD</h1>
+
+        <div class="panel">
+
+            <p class="status">[ PERSONNEL IDENTIFICATION ]</p>
+
+            <h2 id="dashboard-name">LOADING...</h2>
+
+            <p id="dashboard-email"></p>
+
+        </div>
+
+        <div class="grid">
+
+            <div class="puzzle-card">
+                <h3>TEAM MANAGEMENT</h3>
+                <p>View or manage your recruitment unit.</p>
+                <a href="team.html" class="button">ACCESS</a>
+            </div>
+
+            <div class="puzzle-card">
+                <h3>TRAINING FILES</h3>
+                <p>Access the five recruitment examinations.</p>
+                <a href="puzzles.html" class="button">ACCESS</a>
+            </div>
+
+        </div>
+
+        <div class="panel">
+            <p class="status">[ EVENT STATUS ]</p>
+            <h2>APRIL 03, 2027</h2>
+            <p>1:00 PM EDT</p>
+        </div>
+
+        <button onclick="logoutMember()">LOG OUT</button>
+
+    </section>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="supabase.js"></script>
+<script src="script.js"></script>
+
+<script>
+    loadDashboard();
+</script>
+
+</body>
+</html>

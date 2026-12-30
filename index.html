@@ -16,8 +16,9 @@
     <nav>
         <a href="index.html">HOME</a>
         <a href="register.html">REGISTER</a>
+        <a href="login.html">LOGIN</a>
         <a href="team.html">TEAMS</a>
-        <a href="puzzles.html">PUZZLES</a>
+        
     </nav>
 </header>
 
@@ -42,21 +43,90 @@
     </a>
 
 </section>
+<div class="container">
+
+    <section class="panel" style="text-align:center;">
+
+        <p class="status">[ NEXT SCHEDULED ACTIVATION ]</p>
+
+        <h2>THE RECRUITMENT BEGINS</h2>
+
+        <h1 style="font-size:35px;">
+            APRIL 03, 2027
+        </h1>
+
+        <h2>1:00 PM EDT</h2>
+
+        <div id="countdown"
+             style="font-size:25px; color:#a8d5a5; margin:25px 0;">
+            CALCULATING...
+        </div>
+        
+        <!-- BEFORE EVENT RELEASE -->
+        <div id="entrance-locked" class="panel">
+
+            <p class="status">[ ENTRANCE INFORMATION CLASSIFIED ]</p>
+
+            <h2>LOCATION RESTRICTED</h2>
+
+            <p>
+                Entrance instructions are currently classified.
+                All information will be released at the official
+                commencement of the recruitment program.
+            </p>
+
+            <p class="locked">
+                [ AUTHORIZATION PENDING ]
+            </p>
+
+        </div>
+
+
+        <!-- AFTER EVENT RELEASE -->
+        <div id="entrance-released" class="panel" hidden>
+
+            <p class="status">[ ENTRANCE INFORMATION RELEASED ]</p>
+
+            <h2>AUTHORIZED ENTRANCE</h2>
+
+            <p>
+                Congratulations, recruits. The training program
+                is now active.
+            </p>
+
+            <p>
+                Your entrance instructions will appear here.
+            </p>
+
+            <!-- Replace this with your actual entrance information -->
+
+        </div>
+
+        <p>ALL SYSTEMS WILL ACTIVATE UPON RELEASE.</p>
+
+    </section>
+
+</div>
 
 <div class="container">
 
-    <section class="panel">
-        <p class="status">[ SYSTEM STATUS: INACTIVE ]</p>
+    <div class="panel">
 
-        <h2>NOTICE TO ALL RECRUITS</h2>
+        <p class="status">[ ACCESS RESTRICTED ]</p>
+
+        <h2>TRAINING MATERIALS UNAVAILABLE</h2>
 
         <p>
-            The training program has not yet been activated.
-            All classified materials, examination files, and
-            entrance instructions remain restricted until
-            the official commencement of the event.
+            All five examinations will become accessible
+            on April 3, 2027 at 1:00 PM EDT.
         </p>
-    </section>
+
+        <p>
+            Unauthorized access to classified materials
+            is prohibited.
+        </p>
+
+    </div>
 
     <section class="section">
 
@@ -96,5 +166,6 @@
     UNAUTHORIZED ACCESS IS PROHIBITED
 </footer>
 
+<script src="script.js"></script>
 </body>
 </html>

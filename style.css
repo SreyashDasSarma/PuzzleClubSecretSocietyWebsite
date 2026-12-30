@@ -222,3 +222,22 @@ footer {
         width: 92%;
     }
 }
+
+[hidden] {
+    display: none !important;
+}
+
+button:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+}
+
+#countdown {
+    font-family: 'Share Tech Mono', monospace;
+    letter-spacing: 3px;
+}
+
+#final-result {
+    color: #a8d5a5;
+    margin-top: 20px;
+}
